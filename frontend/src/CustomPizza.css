@@ -1,0 +1,36 @@
+.custom-pizza {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff3e5;
+  border-radius: 15px;
+}
+
+.custom-pizza h2 {
+  color: #e63920;
+  text-align: center;
+}
+
+.custom-pizza label {
+  display: block;
+  margin-top: 18px;
+  font-weight: bold;
+}
+
+.custom-pizza select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.custom-pizza input[type="checkbox"] {
+  margin: 10px;
+}
+
+.custom-pizza h3 {
+  color: #e63920;
+  text-align: center;
+  margin-top: 25px;
+}

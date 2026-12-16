@@ -1,0 +1,70 @@
+.checkout-container {
+  max-width: 550px;
+  margin: 35px auto;
+  padding: 28px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-container h2 {
+  text-align: center;
+  color: #e63920;
+  margin-bottom: 25px;
+}
+
+.checkout-container input,
+.checkout-container textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.checkout-container textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.payment-section {
+  margin: 22px 0;
+}
+
+.payment-option {
+  display: block;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.payment-option input {
+  width: auto;
+  margin-right: 10px;
+}
+
+.checkout-container button {
+  width: 100%;
+  padding: 14px;
+  background: #e63920;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout-container button:hover {
+  background: #c92e19;
+}
+
+.coming-soon {
+  color: #888;
+  font-size: 13px;
+  margin-left: 5px;
+}
