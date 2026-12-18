@@ -4,7 +4,7 @@ import Checkout from './Checkout';
 import Cart from './Cart';
 import CustomPizza from './CustomPizza';
 import Login from './login';
-import OrderConfirmation from './orderConfirmation';
+import OrderConfirmation from './OrderConfirmation';
 import { useState } from 'react';
 import './App.css';
 
