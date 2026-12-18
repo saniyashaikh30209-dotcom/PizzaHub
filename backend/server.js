@@ -1,5 +1,5 @@
 const userRoutes = require("./routes/authRoutes");
-const pizzaRoutes = require("./routes/pizzaRoutes");
+const pizzaRoutes = require("./routes/PizzaRoutes");
 const cartRoutes = require("./routes/cartRoutes");
 const orderRoutes = require("./routes/orderRoutes");
 const express = require("express");
