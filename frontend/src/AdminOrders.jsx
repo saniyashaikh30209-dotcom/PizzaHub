@@ -9,7 +9,7 @@ function AdminOrders() {
       const token = localStorage.getItem('token');
 
       const response = await fetch(
-        'http://localhost:5000/api/orders/all',
+        'http://https://pizzahub-1-txdn.onrender.com/api/orders/all',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -47,7 +47,7 @@ function AdminOrders() {
       console.log("ADMIN TOKEN:", token);
 
       const response = await fetch(
-        `http://localhost:5000/api/orders/update-status/${orderId}`,
+        `http://https://pizzahub-1-txdn.onrender.com/api/orders/update-status/${orderId}`,
         {
           method: 'PUT',
           headers: {
