@@ -4,12 +4,14 @@ function AdminOrders() {
   const [orders, setOrders] = useState([]);
   const [loading, setLoading] = useState(true);
 
+  const API_URL = 'https://pizzahub-1-txdn.onrender.com';
+
   const fetchOrders = async () => {
     try {
       const token = localStorage.getItem('token');
 
       const response = await fetch(
-        'http://https://pizzahub-1-txdn.onrender.com/api/orders/all',
+        `${API_URL}/api/orders/all`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -31,6 +33,7 @@ function AdminOrders() {
         alert(data.message || 'Unable to fetch orders');
       }
     } catch (error) {
+      console.error(error);
       alert('Backend connection failed!');
     } finally {
       setLoading(false);
@@ -44,10 +47,9 @@ function AdminOrders() {
   const updateStatus = async (orderId, status) => {
     try {
       const token = localStorage.getItem('token');
-      console.log("ADMIN TOKEN:", token);
 
       const response = await fetch(
-        `http://https://pizzahub-1-txdn.onrender.com/api/orders/update-status/${orderId}`,
+        `${API_URL}/api/orders/update-status/${orderId}`,
         {
           method: 'PUT',
           headers: {
@@ -72,6 +74,7 @@ function AdminOrders() {
         alert(data.message || 'Update failed');
       }
     } catch (error) {
+      console.error(error);
       alert('Backend connection failed!');
     }
   };
