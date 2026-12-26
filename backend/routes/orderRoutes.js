@@ -5,7 +5,7 @@ const express = require("express");
 const router = express.Router();
 
 const Order = require("../models/Order");
-const Cart = require("../models/Cart");
+const Cart = require("../models/cart");
 const razorpay =
   process.env.RAZORPAY_KEY_ID &&
   process.env.RAZORPAY_KEY_SECRET
