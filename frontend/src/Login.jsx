@@ -12,7 +12,7 @@ function Login() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/users/${isRegister ? 'register' : 'login'}`,
+        `https://pizzahub-1-txdn.onrender.com/api/users/${isRegister ? 'register' : 'login'}`,
         {
           method: 'POST',
           headers: {
