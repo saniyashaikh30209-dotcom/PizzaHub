@@ -34,7 +34,7 @@ function App() {
   const handlePlaceOrder = async (order) => {
     try {
       const response = await fetch(
-        "http://https://pizzahub-1-txdn.onrender.com/api/orders/place",
+        "https://pizzahub-1-txdn.onrender.com/api/orders/place",
         {
           method: "POST",
           headers: {
@@ -88,7 +88,7 @@ function App() {
 
     try {
       const pizzaResponse = await fetch(
-        "http://https://pizzahub-1-txdn.onrender.com/api/pizzas"
+        "https://pizzahub-1-txdn.onrender.com/api/pizzas"
       );
 
       const pizzaData = await pizzaResponse.json();
@@ -103,7 +103,7 @@ function App() {
       }
 
       const response = await fetch(
-        "http://https://pizzahub-1-txdn.onrender.com/api/cart/add",
+        "https://pizzahub-1-txdn.onrender.com/api/cart/add",
         {
           method: "POST",
           headers: {

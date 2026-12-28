@@ -16,7 +16,7 @@ function MyOrders() {
 
       try {
         const response = await fetch(
-          `http://https://pizzahub-1-txdn.onrender.com/api/orders/my-orders/${userId}`
+          `https://pizzahub-1-txdn.onrender.com/api/orders/my-orders/${userId}`
         );
 
         const data = await response.json();
